@@ -2,117 +2,539 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gabriel José Dallabona | Currículo</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gabriel José Dallabona | Currículo</title>
 
-    <style>
-        * {
-            box-sizing: border-box;
-        }
+<style>
+:root {
+    --bg: #0b1220;
+    --card: #111c2e;
+    --blue: #38bdf8;
+    --white: #f1f5f9;
+    --muted: #94a3b8;
+    --line: #26364d;
+}
 
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background: #101820;
-            color: white;
-            text-align: center;
-        }
+* {
+    box-sizing: border-box;
+}
 
-        header {
-            padding: 75px 20px 45px;
-        }
+body {
+    margin: 0;
+    padding: 35px 15px;
+    background: var(--bg);
+    color: var(--white);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
 
-        h1 {
-            font-size: 36px;
-            margin-bottom: 10px;
-        }
+.resume {
+    max-width: 950px;
+    margin: auto;
+    background: #0f1929;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 15px 50px #0006;
+}
 
-        header p {
-            color: #b9c5d0;
-        }
+/* CABEÇALHO */
 
-        .container {
-            max-width: 800px;
-            margin: auto;
-            padding: 20px;
-        }
+header {
+    padding: 45px;
+    background: linear-gradient(120deg, #13243b, #0b1729);
+    border-bottom: 2px solid var(--blue);
+    position: relative;
+    overflow: hidden;
+}
 
-        .cards {
-            display: flex;
-            gap: 20px;
-            justify-content: center;
-            flex-wrap: wrap;
-        }
+header::after {
+    content: "⚡";
+    position: absolute;
+    right: 45px;
+    top: 30px;
+    font-size: 100px;
+    opacity: .07;
+}
 
-        .card {
-            background: #1c2b38;
-            padding: 30px;
-            border-radius: 12px;
-            width: 300px;
-        }
+.tag {
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
 
-        .card h2 {
-            color: #55b5e8;
-        }
+h1 {
+    font-size: 34px;
+    margin: 10px 0;
+    letter-spacing: .5px;
+}
 
-        .card a {
-            display: inline-block;
-            background: #267bb5;
-            color: white;
-            text-decoration: none;
-            padding: 12px 22px;
-            border-radius: 7px;
-            margin-top: 15px;
-        }
+.subtitle {
+    color: var(--muted);
+    font-size: 15px;
+}
 
-        .card a:hover {
-            background: #3698d5;
-        }
+.contact {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 25px;
+    margin-top: 22px;
+    font-size: 13px;
+    color: #cbd5e1;
+}
 
-        footer {
-            padding: 35px;
-            color: #8795a2;
-            font-size: 13px;
-        }
-    </style>
+.contact a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* CONTEÚDO */
+
+.content {
+    padding: 35px 45px;
+}
+
+section {
+    margin-bottom: 28px;
+}
+
+h2 {
+    color: var(--blue);
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    padding-bottom: 9px;
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 13px;
+    color: #cbd5e1;
+    margin: 0;
+}
+
+/* EXPERIÊNCIA */
+
+.job {
+    border-left: 2px solid var(--blue);
+    padding: 2px 0 15px 18px;
+    margin-bottom: 15px;
+}
+
+.job h3 {
+    font-size: 14px;
+    margin: 0;
+}
+
+.date {
+    color: var(--blue);
+    font-size: 12px;
+    margin: 3px 0 8px;
+}
+
+/* FORMAÇÃO */
+
+.education {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.edu-card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 9px;
+    padding: 16px;
+}
+
+.edu-card strong {
+    display: block;
+    font-size: 13px;
+}
+
+.edu-card span {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* CONHECIMENTOS */
+
+.skills {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.skill-card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    padding: 17px;
+    border-radius: 9px;
+}
+
+.skill-card h3 {
+    font-size: 13px;
+    margin: 0 0 10px;
+    color: var(--blue);
+}
+
+ul {
+    padding-left: 18px;
+    margin: 0;
+}
+
+li {
+    font-size: 12px;
+    color: #cbd5e1;
+    margin: 5px 0;
+}
+
+/* PROGRAMAS */
+
+.software {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.software span {
+    background: #172b42;
+    border: 1px solid #285070;
+    color: #bae6fd;
+    border-radius: 6px;
+    padding: 9px 13px;
+    font-size: 12px;
+}
+
+/* ILUSTRAÇÃO TÉCNICA */
+
+.tech-visual {
+    background: #0b1729;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 15px;
+    margin-top: 15px;
+}
+
+.tech-visual svg {
+    width: 100%;
+    max-height: 130px;
+}
+
+.tech-caption {
+    font-size: 10px;
+    color: var(--muted);
+    text-align: center;
+    margin-top: 5px;
+}
+
+/* RODAPÉ */
+
+footer {
+    border-top: 1px solid var(--line);
+    padding: 20px;
+    text-align: center;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+@media(max-width:600px) {
+    body {
+        padding: 0;
+    }
+
+    .resume {
+        border-radius: 0;
+    }
+
+    header {
+        padding: 30px 22px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    .content {
+        padding: 25px 22px;
+    }
+
+    .skills,
+    .education {
+        grid-template-columns: 1fr;
+    }
+
+    header::after {
+        right: 15px;
+        font-size: 65px;
+    }
+}
+
+/* IMPRESSÃO */
+
+@media print {
+    @page {
+        size: A4;
+        margin: 10mm;
+    }
+
+    body {
+        background: white;
+        padding: 0;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+
+    .resume {
+        max-width: none;
+        border: none;
+        box-shadow: none;
+        border-radius: 0;
+    }
+
+    header {
+        padding: 25px 30px;
+    }
+
+    .content {
+        padding: 23px 30px;
+    }
+
+    section {
+        margin-bottom: 17px;
+    }
+
+    .job {
+        margin-bottom: 9px;
+        padding-bottom: 7px;
+    }
+
+    footer {
+        padding: 10px;
+    }
+
+    a {
+        text-decoration: none;
+    }
+}
+</style>
 </head>
 
 <body>
 
-    <header>
-        <h1>Gabriel José Dallabona</h1>
-        <p>Estudante | Formação profissional pelo SENAI</p>
-        <p>Elétrica Industrial e Automação Industrial</p>
-    </header>
+<div class="resume">
 
-    <main class="container">
-        <h2>Meus currículos</h2>
+<header>
+    <div class="tag">Currículo profissional</div>
 
-        <div class="cards">
+    <h1>Gabriel José Dallabona</h1>
 
-            <div class="card">
-                <h2>Elétrica</h2>
-                <p>Formação em Eletricista Industrial e conhecimentos em instalações elétricas.</p>
-                <a href="Curriculo_Gabriel_Eletrica.html">
-                    Visualizar currículo
-                </a>
-            </div>
+    <div class="subtitle">
+        Elétrica Industrial | Automação Industrial
+    </div>
 
-            <div class="card">
-                <h2>Automação</h2>
-                <p>Formação em instalações elétricas e automação industrial.</p>
-                <a href="Curriculo_Gabriel_Automacao.html">
-                    Visualizar currículo
-                </a>
-            </div>
+    <div class="contact">
+        <span>📍 Timbó – SC</span>
+        <span>✉ gdallabona7@gmail.com</span>
+        <span>☎ (47) 99197-9913</span>
+    </div>
+</header>
 
+<main class="content">
+
+<section>
+    <h2>Perfil profissional</h2>
+
+    <p>
+        Estudante do Ensino Médio com formação profissional
+        pelo SENAI nas áreas de Eletricidade Industrial e
+        Automação Industrial. Experiência como Jovem Aprendiz
+        na Carrocerias Linshalm, desenvolvendo conhecimentos
+        em instalações elétricas, montagem de circuitos,
+        leitura de diagramas e processos industriais.
+        Profissional dedicado, responsável, organizado e
+        com interesse em ampliar conhecimentos e desenvolver
+        habilidades técnicas no setor industrial.
+    </p>
+</section>
+
+<section>
+    <h2>Experiência profissional</h2>
+
+    <div class="job">
+        <h3>Jovem Aprendiz – Carrocerias Linshalm Industrial</h3>
+        <div class="date">
+            22/01/2026 – 11/12/2026
         </div>
-    </main>
 
-    <footer>
-        © 2026 Gabriel José Dallabona
-    </footer>
+        <p>
+            Formação profissional em Auxiliar em Instalações
+            Elétricas e Automação Industrial, com desenvolvimento
+            de conhecimentos em instalações elétricas, leitura
+            e interpretação de diagramas, manutenção básica
+            de sistemas elétricos e apoio a processos industriais.
+        </p>
+    </div>
+
+    <div class="job">
+        <h3>Jovem Aprendiz – Carrocerias Linshalm Centro</h3>
+        <div class="date">
+            22/01/2025 – 12/12/2025
+        </div>
+
+        <p>
+            Formação em Eletricista Industrial, com conhecimentos
+            em montagem de circuitos, instalações elétricas
+            industriais, utilização de ferramentas e equipamentos,
+            interpretação básica de diagramas e segurança do trabalho.
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2>Formação profissional – SENAI</h2>
+
+    <div class="education">
+
+        <div class="edu-card">
+            <strong>Eletricista Industrial</strong>
+            <span>2025 · 466 horas</span>
+        </div>
+
+        <div class="edu-card">
+            <strong>Auxiliar em Instalações Elétricas e Automação Industrial</strong>
+            <span>2026 · 448 horas</span>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2>Formação acadêmica</h2>
+
+    <div class="edu-card">
+        <strong>Escola de Educação Básica Júlio Scheidemantel</strong>
+        <span>Ensino Médio · 2026–2028</span>
+    </div>
+</section>
+
+<section>
+    <h2>Conhecimentos técnicos</h2>
+
+    <div class="skills">
+
+        <div class="skill-card">
+            <h3>⚡ Elétrica Industrial</h3>
+            <ul>
+                <li>Instalações elétricas básicas</li>
+                <li>Montagem de circuitos elétricos</li>
+                <li>Leitura de diagramas elétricos</li>
+                <li>Utilização de multímetro</li>
+                <li>Noções de manutenção elétrica</li>
+                <li>Segurança do trabalho</li>
+            </ul>
+        </div>
+
+        <div class="skill-card">
+            <h3>⚙ Automação Industrial</h3>
+            <ul>
+                <li>Fundamentos de automação industrial</li>
+                <li>Noções de sistemas automatizados</li>
+                <li>Conhecimentos de Arduino</li>
+                <li>Montagem e simulação de circuitos</li>
+                <li>Noções de processos industriais</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2>Softwares e ferramentas</h2>
+
+    <div class="software">
+        <span>CADe SIMU</span>
+        <span>Arduino IDE</span>
+        <span>Tinkercad</span>
+        <span>NanoCAD</span>
+        <span>Multímetro</span>
+    </div>
+
+    <div class="tech-visual">
+        <svg viewBox="0 0 600 120"
+             xmlns="http://www.w3.org/2000/svg"
+             fill="none">
+
+            <g stroke="#38bdf8" stroke-width="2">
+                <path d="M35 60 H140"/>
+                <path d="M140 60 L165 40 L190 80 L215 40 L240 80 L265 60 H340"/>
+                <path d="M340 60 H420"/>
+                <path d="M420 60 V25 H510"/>
+                <path d="M420 60 V95 H510"/>
+                <circle cx="35" cy="60" r="5" fill="#38bdf8"/>
+                <circle cx="340" cy="60" r="5" fill="#38bdf8"/>
+                <circle cx="510" cy="25" r="5" fill="#38bdf8"/>
+                <circle cx="510" cy="95" r="5" fill="#38bdf8"/>
+            </g>
+
+            <g fill="#bae6fd" font-size="12"
+               font-family="Arial" text-anchor="middle">
+                <text x="85" y="45">ENTRADA</text>
+                <text x="200" y="22">CIRCUITO</text>
+                <text x="420" y="15">SAÍDA</text>
+                <text x="535" y="29">A</text>
+                <text x="535" y="99">B</text>
+            </g>
+        </svg>
+
+        <div class="tech-caption">
+            Representação ilustrativa de um circuito elétrico
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Cursos complementares – SENAI</h2>
+
+    <ul>
+        <li>Tecnologia na Indústria 4.0 na Automação Industrial – 4h</li>
+        <li>IA na Prática: Fundamentos da Inteligência Artificial – 4h</li>
+        <li>Digital Skills: Inteligência Artificial e ChatGPT – 4h</li>
+        <li>Exponencial: O Desafio da Produtividade – 4h</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Competências pessoais</h2>
+
+    <div class="software">
+        <span>Trabalho em equipe</span>
+        <span>Organização</span>
+        <span>Responsabilidade</span>
+        <span>Comunicação</span>
+        <span>Aprendizado contínuo</span>
+    </div>
+</section>
+
+<section>
+    <h2>Informações adicionais</h2>
+    <p>
+        Português – idioma nativo.
+        Participação em provas da OBA e desafios com foguetes (Física).
+    </p>
+</section>
+
+</main>
+
+<footer>
+    Gabriel José Dallabona · Currículo Profissional · 2026
+</footer>
+
+</div>
 
 </body>
 </html>
